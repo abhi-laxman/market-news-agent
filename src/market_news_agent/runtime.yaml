@@ -1,0 +1,4 @@
+mode: dry-run
+key_env: dev
+single_run: true
+save_to_csv: true

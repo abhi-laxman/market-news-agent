@@ -1,0 +1,10 @@
+news_scraper:
+  fetch_full_story: True
+  request_timeout: 15
+  polite_wait_seconds: 1
+  sec_min_interval_seconds: 0.2
+  default_min_interval_seconds: None
+
+sec_agent:
+  name: "JaneDoe"
+  emal: "self.public2give@gmail.com"
